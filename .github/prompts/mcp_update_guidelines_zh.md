@@ -42,7 +42,6 @@ lastReviewedCommit: aabaceef96a38b0d23394e2da771b4fc2a213be0
   `Search_Report_Tool` → `report_search`、\
   `Search_Green_Deal_Tool` → `green_deal_search`、\
   `Search_Internal_Tool` → `internal_search`、\
-  `Search_Patent_Tool` → `patent_search`、\
   `Search_Sci_Tool` → `sci_search`、\
   `Search_ESG_Tool` → `esg_search`、\
   `Search_Edu_Tool` → `edu_search`。

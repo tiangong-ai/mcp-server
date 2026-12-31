@@ -44,9 +44,9 @@ The package is an ESM TypeScript project targeting Node.js 18 or newer. Build ou
 
 ## Current Search Tools
 
-`src/_shared/init_server_http.ts` registers nine tools: `Search_Edu_Tool`, `Search_ESG_Tool`, `Search_Green_Deal_Tool`, `Search_Internal_Tool`, `Search_Patent_Tool`, `Search_Report_Tool`, `Search_Sci_Tool`, `Search_Standard_Tool`, and `Search_Textbook_Tool`.
+`src/_shared/init_server_http.ts` registers eight tools: `Search_Edu_Tool`, `Search_ESG_Tool`, `Search_Green_Deal_Tool`, `Search_Internal_Tool`, `Search_Report_Tool`, `Search_Sci_Tool`, `Search_Standard_Tool`, and `Search_Textbook_Tool`.
 
-The education graph tool and its `edu_graph_search` adapter were removed after the backing education graph service was retired. No graph traversal capability is advertised.
+The education graph tool (`edu_graph_search`) and internal patent search tool (`patent_search`) were removed after their backing services were retired. No graph traversal or internal KB patent search capability is advertised.
 
 ## Source Image Delivery
 

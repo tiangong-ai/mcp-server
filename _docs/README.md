@@ -14,8 +14,8 @@ checkPaths:
   - .github/workflows/docpact.yml
   - .github/prompts/**
   - _docs/**
-lastReviewedAt: 2026-10-12
-lastReviewedCommit: aabaceef96a38b0d23394e2da771b4fc2a213be0
+lastReviewedAt: 2026-12-31
+lastReviewedCommit: 766836d481c63cf55ac8982b7844c8cb67b05d05
 ---
 
 # MCP Documentation

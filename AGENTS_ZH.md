@@ -33,7 +33,6 @@ lastReviewedCommit: aabaceef96a38b0d23394e2da771b4fc2a213be0
 - `Search_Report_Tool`：检索可持续发展与政策报告，可按 `rec_id`、`organization`、`title` 过滤。
 - `Search_Green_Deal_Tool`：查询欧盟绿色协议资料，可选 `rec_id`、`document_id`、`issue_agency`、`tags`、`title` 等过滤条件。
 - `Search_Internal_Tool`：搜索内部知识库，可按 `rec_id` 或 `title` 限定结果。
-- `Search_Patent_Tool`：检索专利摘要与元数据，可按 `country`、`title` 过滤，并支持基于 `publication_date` 的 `dateFilter`。
 - `Search_Standard_Tool`：访问环保 / 可持续标准，可选 `metaContains`、`filter`（记录 ID、发布机构、标准号、标题）与基于 `effective_date` 的 `dateFilter`。
 - `Search_Textbook_Tool`：获取精选环保教材内容，可按 `rec_id`、`title`、`author`、`company_name`、`isbn_number` 过滤，并支持基于 `publication_date` 的时间范围。
 - 所有工具都会先通过 `clean_object.ts` 清洗可选参数，再调用 Supabase Edge Functions。

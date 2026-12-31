@@ -9,7 +9,6 @@ const expectedNames = [
   'Search_Edu_Tool',
   'Search_Green_Deal_Tool',
   'Search_Internal_Tool',
-  'Search_Patent_Tool',
   'Search_Report_Tool',
   'Search_Sci_Tool',
   'Search_Standard_Tool',
@@ -41,8 +40,16 @@ try {
   });
   assert.equal(retiredCall.isError, true);
   assert.match(JSON.stringify(retiredCall.content), /not found/);
+  const retiredPatentCall = await client.callTool({
+    name: 'Search_Patent_Tool',
+    arguments: { query: 'retired-tool-protocol-check' },
+  });
+  assert.equal(retiredPatentCall.isError, true);
+  assert.match(JSON.stringify(retiredPatentCall.content), /not found/);
   assert.equal(backendRequests, 0);
-  console.log('Nine search tools listed; retired graph tool rejected without backend calls.');
+  console.log(
+    'Eight search tools listed; retired graph and patent tools rejected without backend calls.',
+  );
 } finally {
   globalThis.fetch = originalFetch;
   await client.close();
