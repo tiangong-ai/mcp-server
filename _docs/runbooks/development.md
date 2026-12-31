@@ -62,7 +62,7 @@ For an offline public tool inventory check after building, run:
 node dist/src/test_tool_registry.js
 ```
 
-This uses an in-memory MCP client, verifies all nine active tool names and required query schemas, and rejects the retired graph tool without contacting Supabase. It does not validate authentication or backend searches.
+This uses an in-memory MCP client, verifies all eight active tool names and required query schemas, and rejects retired tools without contacting Supabase. It does not validate authentication or backend searches.
 
 Use `src/test.ts`, `test.http`, or the MCP Inspector when tool schemas, transport, auth, or response behavior changes.
 
